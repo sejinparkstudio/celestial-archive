@@ -7,7 +7,7 @@ function App() {
     <Router>
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/sky" element={<SkyView />} />
+        <Route path="/skyview" element={<SkyView />} />
       </Routes>
     </Router>
   );
